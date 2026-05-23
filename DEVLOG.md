@@ -4,3 +4,4 @@
 - 2026-05-19: Noted a couple of comments that could be worded better later.
 - 2026-05-20: Looked over the recent diff and wrote down one small thing to double-check.
 - 2026-05-22: Thought about simplifying a helper or two; nothing urgent, just noted it down.
+- 2026-05-23: Spent a few minutes thinking about how to make the docs easier to skim.
