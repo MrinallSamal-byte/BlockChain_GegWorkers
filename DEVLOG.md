@@ -6,3 +6,4 @@
 - 2026-05-22: Thought about simplifying a helper or two; nothing urgent, just noted it down.
 - 2026-05-23: Spent a few minutes thinking about how to make the docs easier to skim.
 - 2026-05-25: Listed a few minor wording fixes for the docs and left them queued.
+- 2026-05-26: Drafted a few bullet points to expand into proper docs later.
