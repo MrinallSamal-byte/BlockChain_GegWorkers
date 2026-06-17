@@ -11,3 +11,4 @@
 - 2026-06-01: Brief session: organised notes and noted what to pick up next.
 - 2026-06-05: Quick planning pass: broke the next bit of work into smaller steps.
 - 2026-06-08: Noted that a short example would help explain the main entry point.
+- 2026-06-17: Reviewed the folder tree and confirmed the notes match what is actually there.
