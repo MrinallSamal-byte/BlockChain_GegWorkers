@@ -14,3 +14,4 @@
 - 2026-06-17: Reviewed the folder tree and confirmed the notes match what is actually there.
 - 2026-06-29: Double-checked a few assumptions in the docs and left a note to verify them.
 - 2026-12-31: confirmed the local setup still works as described.
+- 2026-06-27: Re-read the last few commits to pick up the thread before the next change.
