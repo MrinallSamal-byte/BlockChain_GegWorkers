@@ -13,3 +13,4 @@
 - 2026-06-08: Noted that a short example would help explain the main entry point.
 - 2026-06-17: Reviewed the folder tree and confirmed the notes match what is actually there.
 - 2026-06-29: Double-checked a few assumptions in the docs and left a note to verify them.
+- 2026-12-31: confirmed the local setup still works as described.
